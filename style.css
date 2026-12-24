@@ -1,0 +1,32 @@
+
+main {max-width: 600px; margin: auto;}
+header {text-align:center;}
+table{width:100%;}
+
+@media (max-width:400px){
+    body{padding :8px;}
+    th, td{padding: 6px;}
+}
+
+body{font-family: Arial, sans-serif; padding: 20px; background-color: #f0f0f0;}
+h1{color: purple;}
+li{margin-bottom: 8px;}
+button {
+    background-color: purple;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+form { background-color: white; padding: 20px; border: 2px solid purple; margin-bottom: 20px; }
+
+label{display: flex; flex-direction:column; gap: 4px;}
+
+input{padding:8px; border: 1px solid #999; border-radius: 4px;}
+
+button:hover{background-color:indigo;}
+
+table {border-collapse: collapse; background-color: white;}
+th, td {border: 1px solid #999; padding: 8px; text-align: left;}
+th {background-color: purple; color: white;}
